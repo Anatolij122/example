@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .gallery img {
+    width: calc(33.33% - 10px); /* 3 ряди */
+    height: auto;
+    display: block;
+  }
+  @media (max-width: 768px) {
+    .gallery img {
+      width: 100%; /* 1 ряд на маленьких екранах */
+    }
+  }
+</style>
+</head>
+<body>
+<div class="gallery">
+  <img src="1.jpg" alt="Зображення 1">
+  <img src="1.jpg" alt="Зображення 2">
+  <img src="1.jpg" alt="Зображення 3">
+  <img src="1.jpg" alt="Зображення 4">
+  <img src="1.jpg" alt="Зображення 5">
+  <img src="1.jpg" alt="Зображення 6">
+</div>
+</body>
+</html>
